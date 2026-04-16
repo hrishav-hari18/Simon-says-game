@@ -1,0 +1,93 @@
+body{
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1e1e2f, #2c2c54);
+    color: white;
+}
+
+.game-box{
+    background: #111;
+    padding: 25px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-top: 40px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.6);
+}
+
+/* Buttons layout */
+.btn-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.line-one, .line-two{
+    display: flex;
+}
+
+/* Buttons */
+.btn{
+    height: 150px;
+    width: 150px;
+    border-radius: 20%;
+    border: 8px solid black;
+    margin: 15px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 20px white;
+}
+
+.btn:active{
+    transform: scale(0.95);
+}
+
+/* Colors */
+.yellow{ background-color: #f99b45; }
+.red{ background-color: #d95980; }
+.purple{ background-color: #819ff9; }
+.green{ background-color: #63aac0; }
+
+/* Flash animations */
+.flash{
+    animation: flashAnim 0.25s;
+}
+
+.userFlash{
+    animation: userAnim 0.25s;
+}
+
+@keyframes flashAnim{
+    0%{ opacity:1; }
+    50%{ opacity:0.4; box-shadow:0 0 40px white; }
+    100%{ opacity:1; }
+}
+
+@keyframes userAnim{
+    0%{ transform: scale(1); }
+    50%{ transform: scale(0.9); box-shadow:0 0 30px black; }
+    100%{ transform: scale(1); }
+}
+
+/* Buttons */
+button{
+    margin: 10px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #444;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #666;
+}
+
+/* Game over */
+body.game-over{
+    background: red;
+}
